@@ -21,4 +21,4 @@ Currently working on my C++ machine learning library **neuro**.
 - Compiler and Interpreter Programming (Learning)
 
 Based in Koblenz, Germany <br>
-*Contact*: salarmanan8@gmail.com
+*Contact*: contact.salaralo@gmail.com
