@@ -20,5 +20,5 @@ Currently working on my C++ machine learning library **neuro**.
 - Operating Systems Development (Learning)
 - Compiler and Interpreter Programming (Learning)
 
-Based in Neuwied, Germany <br>
+Based in Koblenz, Germany <br>
 *Contact*: contact.salaralo@gmail.com
